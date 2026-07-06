@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay Chaturvedi | IPM Student at IIM Jammu</title>
+    <meta name="description" content="Portfolio of Tanmay Chaturvedi, Integrated Programme in Management (IPM) student at IIM Jammu. Showcasing business strategy, marketing, finance, and operations academic projects.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <!-- Background Gradient Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">TC</span>
+                <span class="logo-dot">.</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-grid">
+                <div class="hero-left reveal">
+                    <div class="badge-container">
+                        <span class="badge">IIM Jammu IPM Student</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Tanmay Chaturvedi</span>.
+                    </h1>
+                    <p class="hero-sub">
+                        Integrated Programme in Management (IPM) Student at IIM Jammu
+                    </p>
+                    <p class="hero-desc">
+                        I am a focused management student at IIM Jammu, blending structured business strategy and financial modeling with a keen interest in marketing, operations, and emerging technology. I actively seek out challenging academic initiatives and leadership opportunities to solve complex, real-world problems. My approach combines rigorous analytical thinking with collaborative teamwork to drive practical, high-impact outcomes.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#resume" class="btn btn-primary">
+                            <span>Download Resume</span>
+                            <i data-lucide="download"></i>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span>Explore Portfolio</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/tanmay-chaturvedi-34b116380" target="_blank" rel="noopener noreferrer" class="social-icon-link social-linkedin" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <!-- Gmail -->
+                        <a href="mailto:ipm25135@iimj.ac.in" class="social-icon-link social-gmail" aria-label="Gmail">
+                            <svg viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="currentColor"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right reveal">
+                    <div class="portrait-container">
+                        <!-- Layered Glowing Rings -->
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                        
+                        <!-- Floating Business Icons -->
+                        <div class="floating-icon f-icon-1" title="Analytics"><i data-lucide="trending-up"></i></div>
+                        <div class="floating-icon f-icon-2" title="Business"><i data-lucide="briefcase"></i></div>
+                        <div class="floating-icon f-icon-3" title="Finance"><i data-lucide="bar-chart-3"></i></div>
+                        <div class="floating-icon f-icon-4" title="Strategy"><i data-lucide="lightbulb"></i></div>
+                        <div class="floating-icon f-icon-5" title="Operations"><i data-lucide="settings"></i></div>
+
+                        <div class="portrait-frame">
+                            <img src="assets/tanmay_portrait.jpg" alt="Tanmay Chaturvedi Portrait" class="portrait-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics Banner -->
+            <div class="container stats-banner reveal">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="2">0</h3>
+                        <p class="stat-label">Academic Projects</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="4">0</h3>
+                        <p class="stat-label">Leadership Experiences</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="95.5" data-decimal="1">0</h3>
+                        <p class="stat-label">Highest Academic Score</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation Wheel embedded between sections -->
+        <div style="position: relative; width: 100%; height: 0; z-index: 990;">
+            <div class="nav-wheel-wrapper" id="navWheelWrapper">
+                <button class="wheel-toggle" id="wheelToggleBtn" title="Interactive Navigation Wheel">
+                    <i data-lucide="compass" class="compass-icon"></i>
+                </button>
+                <div class="nav-wheel-container" id="navWheelContainer">
+                    <div class="nav-wheel" id="navWheel">
+                        <div class="wheel-segment" style="--i:0;" data-target="home" title="Home"><span class="wheel-icon"><i data-lucide="home"></i></span></div>
+                        <div class="wheel-segment" style="--i:1;" data-target="about" title="About"><span class="wheel-icon"><i data-lucide="user"></i></span></div>
+                        <div class="wheel-segment" style="--i:2;" data-target="education" title="Education"><span class="wheel-icon"><i data-lucide="graduation-cap"></i></span></div>
+                        <div class="wheel-segment" style="--i:3;" data-target="experience" title="Experience"><span class="wheel-icon"><i data-lucide="briefcase"></i></span></div>
+                        <div class="wheel-segment" style="--i:4;" data-target="projects" title="Projects"><span class="wheel-icon"><i data-lucide="folder-git-2"></i></span></div>
+                        <div class="wheel-segment" style="--i:5;" data-target="achievements" title="Achievements"><span class="wheel-icon"><i data-lucide="award"></i></span></div>
+                        <div class="wheel-segment" style="--i:6;" data-target="skills" title="Skills"><span class="wheel-icon"><i data-lucide="cpu"></i></span></div>
+                        <div class="wheel-segment" style="--i:7;" data-target="resume" title="Resume"><span class="wheel-icon"><i data-lucide="file-text"></i></span></div>
+                        <div class="wheel-segment" style="--i:8;" data-target="contact" title="Contact"><span class="wheel-icon"><i data-lucide="mail"></i></span></div>
+                    </div>
+                    <div class="wheel-center">
+                        <span class="wheel-center-text">TC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info-card glass-card reveal">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="user"></i> Name</span>
+                                <span class="info-val">Tanmay Chaturvedi</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="map-pin"></i> Location</span>
+                                <span class="info-val">Jammu / Lucknow, India</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="graduation-cap"></i> Education</span>
+                                <span class="info-val">Integrated Programme in Management, IIM Jammu</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i data-lucide="compass"></i> Career Interests</span>
+                                <span class="info-val">Consulting, Strategy, Marketing, Operations & Tech</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-bio-card glass-card reveal">
+                        <h3>Background & Aims</h3>
+                        <p class="bio-text">
+                            Currently pursuing a five-year Integrated Programme in Management (IPM) at the Indian Institute of Management Jammu. My studies combine foundation-level undergraduate studies in science, social sciences, and mathematics with postgraduate MBA courses. This dual foundation helps me evaluate organizational problems from both quantitative and strategic viewpoints.
+                        </p>
+                        <p class="bio-text">
+                            Beyond theoretical frameworks, I am committed to experiential growth. I actively participate in committee work, event management, case competitions, and sports. These activities strengthen my teamwork, professional communication, and crisis-management abilities.
+                        </p>
+                        <div class="interests-container">
+                            <h4>Core Interests</h4>
+                            <div class="interests-tags">
+                                <span class="tag">Business Strategy</span>
+                                <span class="tag">Marketing</span>
+                                <span class="tag">Finance</span>
+                                <span class="tag">Sports Management</span>
+                                <span class="tag">Artificial Intelligence</span>
+                                <span class="tag">Data Analytics</span>
+                                <span class="tag">Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-line">
+                        <div class="timeline-progress"></div>
+                    </div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot"><i data-lucide="graduation-cap"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2025 – 2030</span>
+                            <h3>Integrated Programme in Management (IPM)</h3>
+                            <h4 class="timeline-institution">Indian Institute of Management (IIM), Jammu</h4>
+                            <p class="timeline-desc">
+                                A prestigious, comprehensive management programme integrating social sciences, mathematical foundations, and core MBA specializations. Focuses on leadership, data-driven decisions, and global business practices.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right reveal">
+                        <div class="timeline-dot"><i data-lucide="school"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Class XII (ICSE/ISC)</span>
+                            <h3>City Montessori School (CMS), Lucknow</h3>
+                            <h4 class="timeline-institution">Academic Grade: 95.5%</h4>
+                            <p class="timeline-desc">
+                                Specialized in core academic streams. CMS holds the Guinness World Record for the largest school in terms of pupils, instilling values of international cooperation and academic excellence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot"><i data-lucide="award"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Class X (ICSE)</span>
+                            <h3>City Montessori School (CMS), Lucknow</h3>
+                            <h4 class="timeline-institution">Academic Grade: 94.2%</h4>
+                            <p class="timeline-desc">
+                                Comprehensive secondary education, excelling in mathematics, sciences, and environmental studies. Built strong analytical foundations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Leadership & Professional Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="experience-grid">
+                    <!-- RIL Intern -->
+                    <div class="experience-card glass-card reveal">
+                        <div class="exp-header">
+                            <div class="exp-icon-box"><i data-lucide="briefcase"></i></div>
+                            <div class="exp-title-box">
+                                <h3>Business Operations Intern</h3>
+                                <h4 class="company">Reliance Industries Limited</h4>
+                            </div>
+                            <span class="exp-duration">1 Month</span>
+                        </div>
+                        <ul class="exp-bullet-list">
+                            <li>Supported day-to-day business operations across retail divisions.</li>
+                            <li>Observed supply chain processes, tracking inventory movements and logistics workflows.</li>
+                            <li>Assisted in preparing quantitative operational reports and stakeholder presentations.</li>
+                            <li>Collaborated with operations executives to identify potential warehouse bottlenecks.</li>
+                            <li>Developed strong team communication skills and analytical thinking.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Sports Committee -->
+                    <div class="experience-card glass-card reveal">
+                        <div class="exp-header">
+                            <div class="exp-icon-box"><i data-lucide="trophy"></i></div>
+                            <div class="exp-title-box">
+                                <h3>Sports Committee Member</h3>
+                                <h4 class="company">IIM Jammu</h4>
+                            </div>
+                            <span class="exp-duration">Active Member</span>
+                        </div>
+                        <ul class="exp-bullet-list">
+                            <li>Motivated students to actively participate in sports events and wellness routines.</li>
+                            <li>Coordinated inter-hostel matches and annual tournaments.</li>
+                            <li>Helped organize the Inter-IPM Sports Tournament and National Sports Week.</li>
+                            <li>Promoted student well-being and active lifestyles through health campaigns.</li>
+                            <li>Improved overall campus student participation and team engagement.</li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Academic & Strategic Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <!-- Project Container / Carousel Wrapper -->
+                <div class="projects-container">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal" id="project-souled-store">
+                        <div class="project-preview">
+                            <div class="project-header">
+                                <span class="project-subject">Computational Thinking & Analysis</span>
+                                <h3>Souled Store Business Simulation</h3>
+                            </div>
+                            <p class="project-brief">
+                                A computational simulation model constructed to analyze, evaluate, and optimize the multi-channel retail operations of The Souled Store.
+                            </p>
+                            <button class="project-expand-btn btn btn-secondary-sm">
+                                <span>View Case Study</span>
+                                <i data-lucide="chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="project-details">
+                            <div class="details-divider"></div>
+                            <div class="details-grid">
+                                <div class="details-left">
+                                    <h4>Project Overview</h4>
+                                    <p>
+                                        This project applied structured computational thinking principles to diagram, model, and simulate the business operations of the lifestyle apparel brand, The Souled Store. By mapping customer arrivals, selection patterns, inventory thresholds, and supply replenishment delays, we identified core operational constraints.
+                                    </p>
+                                    <h4>Key Outcomes</h4>
+                                    <ul class="project-outcomes">
+                                        <li>Built inventory flow logic to minimize stockouts of high-demand graphics t-shirts.</li>
+                                        <li>Modeled the impact of variable discount strategies on customer demand elasticity.</li>
+                                        <li>Recommended optimal reorder points to reduce holding costs by 15% without hurting service levels.</li>
+                                    </ul>
+                                </div>
+                                <div class="details-right">
+                                    <h4>Core Skills Utilized</h4>
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">Computational Thinking</span>
+                                        <span class="skill-tag">Simulation Modeling</span>
+                                        <span class="skill-tag">Business Analysis</span>
+                                        <span class="skill-tag">Critical Thinking</span>
+                                        <span class="skill-tag">Decision Making</span>
+                                    </div>
+                                    <div class="project-meta-info">
+                                        <div class="meta-item">
+                                            <span class="meta-label">Role:</span>
+                                            <span class="meta-val">Lead Operations Modeler</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <span class="meta-label">Course:</span>
+                                            <span class="meta-val">Principles of Computational Thinking</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal" id="project-gummi-gain">
+                        <div class="project-preview">
+                            <div class="project-header">
+                                <span class="project-subject">Marketing Management & Pitch</span>
+                                <h3>Shark Tank Pitch: Gummi Gain</h3>
+                            </div>
+                            <p class="project-brief">
+                                Created and delivered an investor-ready marketing strategy and business pitch for 'Gummi Gain', an innovative nutritional supplement brand.
+                            </p>
+                            <button class="project-expand-btn btn btn-secondary-sm">
+                                <span>View Pitch Details</span>
+                                <i data-lucide="chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="project-details">
+                            <div class="details-divider"></div>
+                            <div class="details-grid">
+                                <div class="details-left">
+                                    <h4>Project Overview</h4>
+                                    <p>
+                                        Developed a complete market entry strategy, brand identity, and financial valuation model for a fictional product, Gummi Gain—nutritious, vitamin-enriched fitness gummies. The concept was structured and pitched in an interactive "Shark Tank" style setup, demanding rigorous defence of market viability and margins.
+                                    </p>
+                                    <h4>Key Outcomes</h4>
+                                    <ul class="project-outcomes">
+                                        <li>Conducted primary consumer behavior surveys of gym-goers to assess packaging preferences.</li>
+                                        <li>Formulated a competitive pricing model targeting the premium wellness segment.</li>
+                                        <li>Drafted a complete go-to-market plan outlining retail partnerships and influencer strategies.</li>
+                                    </ul>
+                                </div>
+                                <div class="details-right">
+                                    <h4>Core Skills Utilized</h4>
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">Marketing Strategy</span>
+                                        <span class="skill-tag">Consumer Behaviour</span>
+                                        <span class="skill-tag">Branding & Identity</span>
+                                        <span class="skill-tag">Business Communication</span>
+                                        <span class="skill-tag">Presentation Skills</span>
+                                    </div>
+                                    <div class="project-meta-info">
+                                        <div class="meta-item">
+                                            <span class="meta-label">Role:</span>
+                                            <span class="meta-val">Brand & Strategy Lead</span>
+                                        </div>
+                                        <div class="meta-item">
+                                            <span class="meta-label">Course:</span>
+                                            <span class="meta-val">Marketing Management</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card glass-card reveal">
+                        <div class="ach-icon-box"><i data-lucide="award"></i></div>
+                        <h3>Case Study Finalist</h3>
+                        <h4 class="ach-org">Shaheed Sukhdev College of Business Studies</h4>
+                        <p class="ach-desc">
+                            Reached the Final Round of the case competition nationwide.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card glass-card reveal">
+                        <div class="ach-icon-box"><i data-lucide="binary"></i></div>
+                        <h3>IMO Certificate of Merit</h3>
+                        <h4 class="ach-org">International Mathematics Olympiad</h4>
+                        <p class="ach-desc">
+                            Awarded the Certificate of Merit for outstanding results, achieving a State Rank of 977.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="achievement-card glass-card reveal">
+                        <div class="ach-icon-box"><i data-lucide="globe"></i></div>
+                        <h3>ISTSE Rank Holder</h3>
+                        <h4 class="ach-org">Indian School Talent Search Exam</h4>
+                        <p class="ach-desc">
+                            Earned a Certificate of Participation with a notable International Rank of 104 in analytical logic assessment.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 4 -->
+                    <div class="achievement-card glass-card reveal">
+                        <div class="ach-icon-box"><i data-lucide="activity"></i></div>
+                        <h3>Physical Education Merit</h3>
+                        <h4 class="ach-org">City Montessori School</h4>
+                        <p class="ach-desc">
+                            Achieved the Top Position in Physical Education in Class XI, highlighting a balanced commitment to sports.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Skills & Capabilities</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="skills-layout-grid">
+                    <!-- Skills Orbit Area (Interactive Graphic) -->
+                    <div class="skills-orbit-wrapper glass-card reveal">
+                        <h3>Interactive Skills Orbit</h3>
+                        <p class="orbit-instruction">Hover over the orbit to pause rotation; click a skill to focus on it.</p>
+                        
+                        <div class="skills-orbit-container" id="orbitContainer">
+                            <div class="orbit-center">
+                                <span class="orbit-center-lbl">IPM</span>
+                                <span class="orbit-center-sub">Core</span>
+                            </div>
+                            
+                            <!-- Revolving Skill Capsules (Dynamically Positioned or via variables in CSS) -->
+                            <div class="orbit-ring ring-inner">
+                                <div class="orbit-item" style="--angle: 0deg; --radius: 110px;" data-skill="AI"><i data-lucide="sparkles"></i> AI</div>
+                                <div class="orbit-item" style="--angle: 90deg; --radius: 110px;" data-skill="Coding"><i data-lucide="code"></i> Coding</div>
+                                <div class="orbit-item" style="--angle: 180deg; --radius: 110px;" data-skill="Office"><i data-lucide="file-spreadsheet"></i> Office</div>
+                                <div class="orbit-item" style="--angle: 270deg; --radius: 110px;" data-skill="Research"><i data-lucide="search"></i> Research</div>
+                            </div>
+                            
+                            <div class="orbit-ring ring-outer">
+                                <div class="orbit-item" style="--angle: 30deg; --radius: 200px;" data-skill="Strategy">Strategy</div>
+                                <div class="orbit-item" style="--angle: 80deg; --radius: 200px;" data-skill="Leadership">Leadership</div>
+                                <div class="orbit-item" style="--angle: 130deg; --radius: 200px;" data-skill="Finance">Finance</div>
+                                <div class="orbit-item" style="--angle: 180deg; --radius: 200px;" data-skill="Marketing">Marketing</div>
+                                <div class="orbit-item" style="--angle: 230deg; --radius: 200px;" data-skill="Analysis">Analysis</div>
+                                <div class="orbit-item" style="--angle: 280deg; --radius: 200px;" data-skill="Presentation">Presentation</div>
+                                <div class="orbit-item" style="--angle: 330deg; --radius: 200px;" data-skill="Teamwork">Teamwork</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills List Categorized -->
+                    <div class="skills-list-wrapper reveal">
+                        <div class="skills-category-card glass-card">
+                            <h3>Technical Skills</h3>
+                            <div class="skills-tags-container">
+                                <div class="skill-pill">
+                                    <span>Artificial Intelligence</span>
+                                    <div class="pill-bar" style="--width: 75%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Data Analysis</span>
+                                    <div class="pill-bar" style="--width: 80%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Basic Coding</span>
+                                    <div class="pill-bar" style="--width: 65%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Microsoft Office Suite</span>
+                                    <div class="pill-bar" style="--width: 90%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Business Research</span>
+                                    <div class="pill-bar" style="--width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skills-category-card glass-card">
+                            <h3>Professional Skills</h3>
+                            <div class="skills-tags-container">
+                                <div class="skill-pill">
+                                    <span>Leadership</span>
+                                    <div class="pill-bar" style="--width: 85%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Communication</span>
+                                    <div class="pill-bar" style="--width: 90%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Problem Solving & Analysis</span>
+                                    <div class="pill-bar" style="--width: 88%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Time Management</span>
+                                    <div class="pill-bar" style="--width: 80%;"></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span>Teamwork & Adaptability</span>
+                                    <div class="pill-bar" style="--width: 92%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurricular Activities Section -->
+        <section id="extracurricular" class="extracurricular-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Extracurricular Engagement</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="extra-scroll-container reveal">
+                    <!-- Activity 1 -->
+                    <div class="extra-card glass-card">
+                        <div class="extra-icon"><i data-lucide="dribbble"></i></div>
+                        <div class="extra-body">
+                            <h3>Competitive Sports</h3>
+                            <p class="extra-sub">Cricket & Football</p>
+                            <p class="extra-desc">
+                                Represent hostel teams and participate in inter-departmental tournaments, building mental resilience and quick strategic action under match pressure.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="extra-card glass-card">
+                        <div class="extra-icon"><i data-lucide="palette"></i></div>
+                        <div class="extra-body">
+                            <h3>Fine Arts</h3>
+                            <p class="extra-sub">Sketching</p>
+                            <p class="extra-desc">
+                                Practicing freehand drawing and sketching, which sharpens visual focus, spatial orientation, and attention to detail.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 3 -->
+                    <div class="extra-card glass-card">
+                        <div class="extra-icon"><i data-lucide="mic"></i></div>
+                        <div class="extra-body">
+                            <h3>Public Speaking</h3>
+                            <p class="extra-sub">Elocution & Presentations</p>
+                            <p class="extra-desc">
+                                Actively participate in student seminars and discussions. Focus on expressing management concepts in clear, direct language.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 4 -->
+                    <div class="extra-card glass-card">
+                        <div class="extra-icon"><i data-lucide="calendar"></i></div>
+                        <div class="extra-body">
+                            <h3>Committee Coordination</h3>
+                            <p class="extra-sub">Event Management</p>
+                            <p class="extra-desc">
+                                Coordinating event logistics, managing resource allocations, and collaborating with cross-functional student teams under strict schedules.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Preview & Download Section -->
+        <section id="resume" class="resume-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Curriculum Vitae</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="resume-layout reveal">
+                    <div class="resume-preview-wrapper glass-card">
+                        <div class="resume-sheet">
+                            <!-- Header -->
+                            <div class="rs-header">
+                                <h2>TANMAY CHATURVEDI</h2>
+                                <p>IPM Student at IIM Jammu | Strategy, Marketing & Operations Enthusiast</p>
+                                <div class="rs-contact-info">
+                                    <span><i data-lucide="mail"></i> ipm25135@iimj.ac.in</span>
+                                    <span><i data-lucide="phone"></i> +91 XXXXX XXXXX</span>
+                                    <span><i data-lucide="map-pin"></i> Jammu, India</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Body -->
+                            <div class="rs-body">
+                                <div class="rs-col-left">
+                                    <div class="rs-section">
+                                        <h3>EDUCATION</h3>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">2025 - 2030</span>
+                                            <h4>Integrated Programme in Management (IPM)</h4>
+                                            <p class="rs-inst">IIM Jammu</p>
+                                        </div>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">2025</span>
+                                            <h4>Class XII - ICSE / ISC</h4>
+                                            <p class="rs-inst">City Montessori School, Lucknow | 95.5%</p>
+                                        </div>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">2023</span>
+                                            <h4>Class X - ICSE</h4>
+                                            <p class="rs-inst">City Montessori School, Lucknow | 94.2%</p>
+                                        </div>
+                                    </div>
+                                    <div class="rs-section">
+                                        <h3>TECHNICAL SKILLS</h3>
+                                        <p class="rs-skills-text">Artificial Intelligence, Data Analysis, Basic Coding (Python/HTML/JS), Microsoft Office Suite, Business Simulation Modeling.</p>
+                                    </div>
+                                    <div class="rs-section">
+                                        <h3>ACADEMIC PROJECTS</h3>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">Computational Thinking | IIM Jammu</span>
+                                            <h4>Souled Store Business Simulation</h4>
+                                            <p>Built a simulation model to optimize inventory flow, pricing strategy, and operational decision-making for a retail business using computational thinking principles.</p>
+                                        </div>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">Marketing Management | IIM Jammu</span>
+                                            <h4>Shark Tank Pitch — Gummi Gain</h4>
+                                            <p>Developed and presented a complete Shark Tank-style business pitch for a nutritional supplement brand, including market research, branding, pricing, and financial projections.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="rs-col-right">
+                                    <div class="rs-section">
+                                        <h3>EXPERIENCE & COMMITTEES</h3>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">Reliance Industries Limited</span>
+                                            <h4>Business Operations Intern</h4>
+                                            <p>Assisted logistics operations tracking, compiled warehouse performance reports, and supported core process mapping.</p>
+                                        </div>
+                                        <div class="rs-entry">
+                                            <span class="rs-date">IIM Jammu Committees</span>
+                                            <h4>Sports Committee</h4>
+                                            <p>Coordinated sports campaigns, managed campus athletic leagues, and encouraged student well-being through fitness events.</p>
+                                        </div>
+                                    </div>
+                                    <div class="rs-section">
+                                        <h3>KEY ACHIEVEMENTS</h3>
+                                        <ul class="rs-bullets">
+                                            <li>National Case Competition Finalist at SSCBS, Delhi University.</li>
+                                            <li>IMO Certificate of Merit holder (State Rank 977).</li>
+                                            <li>ISTSE Certificate of Merit (International Rank 104).</li>
+                                            <li>Certificate of Merit — Top position in Physical Education, Class XI.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-actions-card glass-card">
+                        <h3>Review & Download</h3>
+                        <p class="resume-cta-text">
+                            Access my full curriculum vitae to review my academic performance, leadership activities, technical certifications, and references.
+                        </p>
+                        <!-- Download Resume Link pointing to a simulated file or placeholder pdf -->
+                        <a href="assets/tanmay_portrait.jpg" download="Tanmay_Chaturvedi_Resume.jpg" class="btn btn-primary">
+                            <span>Download PDF Resume</span>
+                            <i data-lucide="file-down"></i>
+                        </a>
+                        <div class="resume-checklist">
+                            <div class="chk-item"><i data-lucide="check" class="chk-icon"></i> <span>Updated: July 2026</span></div>
+                            <div class="chk-item"><i data-lucide="check" class="chk-icon"></i> <span>Format: Standard Corporate</span></div>
+                            <div class="chk-item"><i data-lucide="check" class="chk-icon"></i> <span>ATS Friendly Layout</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper glass-card reveal">
+                        <form id="portfolioContactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="formName">Full Name</label>
+                                <input type="text" id="formName" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formEmail">Email Address</label>
+                                <input type="email" id="formEmail" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formMessage">Your Message</label>
+                                <textarea id="formMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+
+                    <!-- Contact Details Sidebar -->
+                    <div class="contact-info-wrapper glass-card reveal">
+                        <h3>Connect With Me</h3>
+                        <p class="contact-intro-text">
+                            Feel free to reach out for internship inquiries, project collaborations, committee initiatives, or professional networking.
+                        </p>
+                        
+                        <div class="contact-channels">
+                            <!-- Gmail -->
+                            <div class="channel">
+                                <div class="channel-icon channel-icon-gmail">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="currentColor"/></svg>
+                                </div>
+                                <div class="channel-details">
+                                    <span class="channel-title">Gmail</span>
+                                    <a href="mailto:ipm25135@iimj.ac.in" class="channel-link">ipm25135@iimj.ac.in</a>
+                                </div>
+                            </div>
+                            <!-- LinkedIn -->
+                            <div class="channel">
+                                <div class="channel-icon channel-icon-linkedin">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                                </div>
+                                <div class="channel-details">
+                                    <span class="channel-title">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/tanmay-chaturvedi-34b116380" target="_blank" rel="noopener noreferrer" class="channel-link">linkedin.com/in/tanmay-chaturvedi-34b116380</a>
+                                </div>
+                            </div>
+                            <!-- Location -->
+                            <div class="channel">
+                                <div class="channel-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="channel-details">
+                                    <span class="channel-title">Location</span>
+                                    <span class="channel-text">IIM Jammu, Jammu & Kashmir, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Tanmay Chaturvedi. All rights reserved.</p>
+                <p class="designer-credit">Designed & Built by Tanmay Chaturvedi</p>
+                <div class="footer-socials" style="margin-top: 15px; display: flex; gap: 15px;">
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/tanmay-chaturvedi-34b116380" target="_blank" rel="noopener noreferrer" class="social-icon-link social-linkedin" aria-label="LinkedIn" style="width: 40px; height: 40px;">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <!-- Gmail -->
+                    <a href="mailto:ipm25135@iimj.ac.in" class="social-icon-link social-gmail" aria-label="Gmail" style="width: 40px; height: 40px;">
+                        <svg viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <a href="#home" class="btn btn-secondary-sm back-to-top" id="backToTopBtn" aria-label="Back to Top">
+                    <span>Back to Top</span>
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
